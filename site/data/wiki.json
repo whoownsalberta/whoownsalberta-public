@@ -3,6 +3,25 @@
     {
       "byline": "WhoOwnsAlberta Investigative Desk",
       "cited_entry_ids": [
+        "surplus-claim-q2-windfall",
+        "surplus-claim-six-year-streak",
+        "surplus-claim-breakeven-rules",
+        "surplus-claim-cash-and-debt",
+        "surplus-claim-government-account",
+        "surplus-claim-heritage-per-capita",
+        "surplus-claim-oil-sands-royalty-share",
+        "surplus-claim-ogp-proposal"
+      ],
+      "deck": "Primary Treasury Board, Heritage Fund, oil sands project data, and Statistics Canada records show six years of budgeted deficits bailed out by oil, only $3.9B in actual surplus cash, and a Heritage Fund still half its 1986 value per Albertan.",
+      "featured": true,
+      "id": "alberta-q2-surplus-windfall-fact-check",
+      "kicker": "Public Finances & Royalties",
+      "published_at": null,
+      "title": "Oil Price Windfall, Not Fiscal Magic: Inside Alberta's $8.5-Billion Q2 Surplus and Heritage Fund Claims"
+    },
+    {
+      "byline": "WhoOwnsAlberta Investigative Desk",
+      "cited_entry_ids": [
         "b44-claim-crown-corp-repeal",
         "b44-claim-government-rationale",
         "b44-claim-fatality-mandatory-repeal",
@@ -70,6 +89,28 @@
       "kicker": "Policing & Accountability · Primary Statutory Audit",
       "published_at": "2026-11-27",
       "title": "Inside Bill 44: Alberta's Provincial Police Reversal, Custodial Death Inquiries, and $200M Sheriffs Budget (Statutory Audit)"
+    },
+    {
+      "byline": "WhoOwnsAlberta.info Research Desk",
+      "cited_entry_ids": [
+        "sdc-claim-copay-cap-increase-1994-2026",
+        "sdc-claim-bill11-statutory-cob",
+        "sdc-claim-biologics-and-cap-exhaustion",
+        "sdc-money-public-drug-program-spending",
+        "sdc-claim-projected-savings-and-employer-shift",
+        "sdc-lead-ministerial-savings-and-retiree-redesign",
+        "sdc-claim-bill11-age65-employer-ban",
+        "sdc-calc-household-cost-waterfalls",
+        "sdc-lead-biologic-adjudication-and-psp-gaps",
+        "sdc-claim-five-province-drug-baseline",
+        "sdc-claim-government-rationale-countercontext"
+      ],
+      "deck": "Enacted statute confirms Bill 11 (2025) preserves Coverage for Seniors as a safety net for biologics after cap exhaustion — but captures individually purchased and voluntary retiree plans alongside employer group plans.",
+      "featured": true,
+      "id": "seniors-drug-coverage-bill-11-and-copays",
+      "kicker": "Health & Seniors",
+      "published_at": "2026-11-28",
+      "title": "Alberta Raised Seniors' Drug Copays 40% — Then Bill 11 Made Private and Retiree Plans Pay First"
     }
   ],
   "entries": [
@@ -872,10 +913,609 @@
       "research_state": "approved",
       "summary": "November 19, 2025 Canadian Press reporting published by Global News reported roughly $109 million in taxpayer costs by adding the Auditor General’s $77 million extra-cost estimate to the $32 million rounded acquisition figure ($77M + $31.5M unrounded = $108.5M). The Auditor General’s 48-page November 2025 report never prints $109 million and excludes the $32 million acquisition from its unsuccessful-procurement cost table because AHS acquired operating assets and assumed liabilities at fair value. WhoOwnsAlberta.info keeps these accounting bases separate rather than combining them.",
       "title": "Why some headlines report $109 million"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "WhoOwnsAlberta.info arithmetic model anchored to AHCIA Part 3 and Coverage for Seniors program terms",
+      "citations": [
+        {
+          "locator": "Benefits provided: Prescription drugs",
+          "source_id": "sdc-src-goa-cfs",
+          "stance": "supports"
+        },
+        {
+          "locator": "Part 3, Division 2, s. 77(2), p. 79",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Part 3, Division 2, s. 77(3)(b)(i)-(iv), p. 79",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Part 3, Division 3, s. 78(1)(a)-(b), p. 80",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "analysis",
+      "id": "sdc-calc-household-cost-waterfalls",
+      "kind": "calculation",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Illustrative arithmetic holding Alberta Drug Benefit List eligibility constant: (1) Plan 66 only — a senior filling four capped maintenance prescriptions quarterly (16 fills/year) pays $400/year before July 2025 ($25/fill) versus $560/year after April 2026 ($35/fill), up +$160/year (+40%; +$120/year per monthly-dispensed capped drug). (2) Plan 66 plus a capped $1,500/year personal supplemental plan — previously covered 100% of $25 co-pays (up to 60 capped fills/year) with $0 at the counter; under private-first billing, a $2,000/month biologic exhausts the $1,500 cap on Month 1, leaving the senior paying private premiums plus $35/fill Plan 66 co-pays for the remainder of the year. (3) Working senior 65+ on an active employer group plan — retains workplace drug/health coverage past 65, shifting primary drug claims from Plan 66 onto the employer plan.",
+      "title": "Illustrative pharmacy-counter cost waterfalls across three senior archetypes (pre-July 2025 vs. post-Oct. 2026)"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Alberta King's Printer (RSA 2000, c. A-20, ss. 78-81); Government of Alberta; AGA Benefit Solutions",
+      "citations": [
+        {
+          "locator": "Part 3, Division 3, s. 78(1)(a)-(b), p. 80",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Part 3, Division 3, s. 80(2)(a)(iii) and s. 81(1), pp. 81-82",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Status and Key changes: Alberta Health Care Insurance Act",
+          "source_id": "sdc-src-goa-bill11-official",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "sdc-claim-bill11-age65-employer-ban",
+      "kind": "claim",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Under Part 3, Division 3 (ss. 78-81) of the amended Alberta Health Care Insurance Act (in force Oct. 1, 2026), employers cannot include or authorize plan provisions that terminate membership or terminate, reduce, or modify drug and supplemental benefits solely because of age (except narrow Food and Drugs Act or prescriber age-appropriateness exceptions in s. 78(2)). Contrary provisions have no force or effect (s. 79), and the Minister may issue compliance, reinstatement, and reimbursement orders enforceable in the Court of King's Bench (ss. 80-81). Government and insurer guidance clarify that the mandate protects actively employed workers aged 65+ without imposing minimum benefit levels or prohibiting age restrictions in post-retirement plans.",
+      "title": "Bill 11 prohibits employers from terminating or reducing active-employee drug and health benefits at age 65"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Alberta King's Printer (RSA 2000, c. A-20, Part 3); Government of Alberta Proclamations; ARTA; Equitable Life",
+      "citations": [
+        {
+          "locator": "Part 3, Division 1, s. 74(1)(i) and s. 74(2), p. 78",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Part 3, Division 2, s. 77(2), p. 79",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Health Statutes Amendment Act, 2025 (No. 2) (SA 2025 c21) entry",
+          "source_id": "sdc-src-goa-proclamations",
+          "stance": "supports"
+        },
+        {
+          "locator": "Status and Key changes: Alberta Health Care Insurance Act",
+          "source_id": "sdc-src-goa-bill11-official",
+          "stance": "supports"
+        },
+        {
+          "locator": "What does this change mean for ARTA members residing in Alberta? (Oct. 8, 2026)",
+          "source_id": "sdc-src-arta-bill11",
+          "stance": "supports"
+        },
+        {
+          "locator": "Section 1: Province becomes payor of last resort",
+          "source_id": "sdc-src-equitable-bill11",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "sdc-claim-bill11-statutory-cob",
+      "kind": "claim",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Bill 11 (Health Statutes Amendment Act, 2025 (No. 2), SA 2025, c. 21; Royal Assent Dec. 11, 2025; Part 3 proclaimed in force Oct. 1, 2026 — distinct from Bill 11 (2024) on policing) added Part 3 (ss. 74-82) to the Alberta Health Care Insurance Act. Section 77 designates Coverage for Seniors and Non-Group Coverage as payor of last resort for prescription drugs, ambulance, clinical psychology, chiropractic, home nursing, diabetic supplies, and listed medical benefits. Section 74(1)(i) defines private plans to include arrangements established or maintained by an employer, a person, or an unincorporated group (including municipal and provincial employee plans under s. 74(2)), legally capturing individually purchased and voluntary member-funded retiree plans such as ARTA Benefit Plans (confirmed by ARTA on Oct. 8, 2026). Insurer compliance notices (Equitable Life, AGA) confirm Health Care Spending Accounts are excluded from mandatory first-payor exhaustion.",
+      "title": "Bill 11 (2025) made public drug plans payor of last resort and captured individual and retiree plans"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Alberta King's Printer (RSA 2000, c. A-20, s. 77(3)); Government of Alberta; Calgary Herald",
+      "citations": [
+        {
+          "locator": "Part 3, Division 2, s. 77(3)(b)(i)-(iv), p. 79",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Coordination of benefits: Changes for Albertans",
+          "source_id": "sdc-src-goa-cfs",
+          "stance": "supports"
+        },
+        {
+          "locator": "Calgary Herald, Sept. 25, 2026 (projected savings & prior authorization warning)",
+          "source_id": "sdc-src-calgary-herald-bill11",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "sdc-claim-biologics-and-cap-exhaustion",
+      "kind": "claim",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Primary statutory text refutes claims that Bill 11 eliminates Coverage for Seniors eligibility for Special Authorization biologics. Under AHCIA s. 77(3) and official Alberta.ca Coverage for Seniors coordination rules, when an alternative private plan pays nothing, pays only part (for instance after hitting an annual cap), deems the member ineligible, or denies a claim, Plan 66 remains authorized to pay its standard 70% share (capped at $35 per prescription) on eligible Alberta Drug Benefit List drugs. However, private-first billing forces capped personal or retiree supplemental plans to absorb 100% of drug costs up front until their annual maximum exhausts, and benefits consultants (Calgary Herald, Sept. 25, 2026) warned patients on expensive medications must secure separate private-plan prior authorization to avoid dispensing interruptions.",
+      "title": "Skeptical check: Bill 11 preserves Plan 66 backstop for biologics after cap exhaustion, but creates cap-burnout and prior-authorization friction"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Government of Alberta (Primary and Preventative Health Services); Alberta Blue Cross; RxA",
+      "citations": [
+        {
+          "locator": "Pharmacy Benefact No. 1256, p. 1 (June 2025)",
+          "source_id": "sdc-src-abc-benefact-1256",
+          "stance": "supports"
+        },
+        {
+          "locator": "Benefits provided: Prescription drugs",
+          "source_id": "sdc-src-goa-cfs",
+          "stance": "supports"
+        },
+        {
+          "locator": "Media release body and Quick facts",
+          "source_id": "sdc-src-goa-copay-release",
+          "stance": "supports"
+        },
+        {
+          "locator": "Increased Medication Copays for Seniors and Non-Group Coverage",
+          "source_id": "sdc-src-rxa-copays",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "sdc-claim-copay-cap-increase-1994-2026",
+      "kind": "claim",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Announced June 10, 2025 and implemented via Alberta Blue Cross Pharmacy Benefact No. 1256, Alberta raised the maximum 30% prescription drug co-payment cap under Coverage for Seniors (Plan 66) and Non-Group Coverage by $1 per month over 10 months from July 1, 2025 to April 1, 2026, moving from $25 to $35 per fill (+40%). The $25 cap had stood unchanged since 1994 across 31 years of PC, Notley NDP (2015-2019), and Kenney UCP (2019-2022) governments. Alberta Health reported pre-increase average co-payments of $8.44 for Coverage for Seniors (~5% hitting the cap) and $11.30 for Non-Group (~18% hitting the cap), projected to rise to $9.87 and $14.31. The Alberta Pharmacists' Association (RxA) noted Alberta Health had no plan to notify seniors by letter mail.",
+      "title": "Coverage for Seniors maximum prescription co-payment rose 40% ($25 to $35) after 31 years unchanged"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Governments of Ontario, British Columbia, Saskatchewan, Manitoba, and Quebec (RAMQ 2026-27 schedule)",
+      "citations": [
+        {
+          "locator": "Ontario Drug Benefit: For people 65 and older",
+          "source_id": "sdc-src-prov-on-odb",
+          "stance": "supports"
+        },
+        {
+          "locator": "Fair PharmaCare Regular Assistance Levels table",
+          "source_id": "sdc-src-prov-bc-pharmacare",
+          "stance": "supports"
+        },
+        {
+          "locator": "Seniors' Drug Plan: Eligibility & Benefits",
+          "source_id": "sdc-src-prov-sk-seniors",
+          "stance": "supports"
+        },
+        {
+          "locator": "About the Manitoba Pharmacare Program",
+          "source_id": "sdc-src-prov-mb-pharmacare",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "sdc-claim-five-province-drug-baseline",
+      "kind": "claim",
+      "next_check": "2027-07-01",
+      "research_state": "approved",
+      "summary": "Comparing post-October 2026 Alberta (universal, $0 premium, private-first, 30% up to $35/Rx, no annual cap) against five Canadian provinces: Ontario (ODB) is public-first at 65+ with a $100 annual deductible and up to $6.11/Rx ($0/$2 low-income); Saskatchewan (Seniors' Drug Plan) uses private-first coordination and a $25/Rx cap, but income-tests eligibility ($81,633 net income cutoff for 2027); British Columbia (Fair PharmaCare) and Manitoba (Pharmacare) use income-tested annual deductibles (e.g., $1,400 deductible / $1,875 family maximum in BC at $45,001-$48,333 income; 3.45%-7.77% of adjusted family income in Manitoba); and Quebec (RAMQ) mandates private group plans where eligible and charges public enrollees up to $789/year in premiums plus a $21.25/month deductible and 30% coinsurance capped at $1,263/year (2026-27).",
+      "title": "Five-province baseline: Alberta remains universal and premium-free, but pairs private-first COB with higher per-fill caps than Ontario or Saskatchewan"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Government of Alberta (Primary and Preventative Health Services; Hospital and Surgical Health Services)",
+      "citations": [
+        {
+          "locator": "Media release inflation and BC comparison",
+          "source_id": "sdc-src-goa-copay-release",
+          "stance": "supports"
+        },
+        {
+          "locator": "Media release body and Quick facts",
+          "source_id": "sdc-src-goa-copay-release",
+          "stance": "supports"
+        },
+        {
+          "locator": "Coordination of benefits: Changes for Albertans",
+          "source_id": "sdc-src-goa-cfs",
+          "stance": "supports"
+        },
+        {
+          "locator": "Status and Key changes: Alberta Health Care Insurance Act",
+          "source_id": "sdc-src-goa-bill11-official",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "attributed_claim",
+      "id": "sdc-claim-government-rationale-countercontext",
+      "kind": "claim",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Alberta Health states that Coverage for Seniors remains premium-free and non-income-tested for all Alberta seniors 65+, that combined seniors and non-group costs have grown nearly 7% annually, that a 1994 $25 cap indexed to inflation would be roughly $48, that public plans cover 40.1% of prescribed drug spending in Alberta (second highest after Ontario's 40.8%, versus a 30% provincial average), that an uninsured Alberta senior with $900/year in drug costs pays $270 compared with ~$900 in BC above $31,000 income, and that low-income seniors can apply to Special Needs Assistance for Seniors. On Bill 11, the ministry states payor-of-last-resort rules ensure public funds act as a safety net for uninsured Albertans while stopping employers from terminating active workers' benefits at age 65.",
+      "title": "Government fiscal-sustainability rationale and counter-context for Coverage for Seniors changes"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Calgary Herald; AGA Benefit Solutions (citing Alberta Blue Cross); CBC News (citing HUB International); ARTA",
+      "citations": [
+        {
+          "locator": "Calgary Herald, Sept. 25, 2026 (projected savings & prior authorization warning)",
+          "source_id": "sdc-src-calgary-herald-bill11",
+          "stance": "supports"
+        },
+        {
+          "locator": "What is the expected impact on drug costs for affected private plans? (Sept. 22, 2026)",
+          "source_id": "sdc-src-aga-bill11",
+          "stance": "supports"
+        },
+        {
+          "locator": "What does this change mean for ARTA members residing in Alberta? (Oct. 8, 2026)",
+          "source_id": "sdc-src-arta-bill11",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "attributed_claim",
+      "id": "sdc-claim-projected-savings-and-employer-shift",
+      "kind": "claim",
+      "next_check": "2027-01-15",
+      "research_state": "approved",
+      "summary": "Kept separate from voted budgets as actuarial and press-reported projections: the Calgary Herald (Sept. 25, 2026) reported the Alberta government is anticipated to save $35M to $54M annually from the Bill 11 payor-of-last-resort shift. On the private-plan side, AGA Benefit Solutions (Sept. 22, 2026) cited Alberta Blue Cross estimates of an average 2% to 5% increase in drug claims (and up to 0.4% overall extended health care cost) for active employer plans covering workers 65+ — matching HUB International's 2% to 5% projection reported by CBC News. ARTA (Oct. 8, 2026), Manulife, Marsh, and the National Association of Federal Retirees warned that shifting primary drug claims onto private and voluntary retiree plans will pressure renewal premiums and prompt plan-design cutbacks.",
+      "title": "Reported provincial savings ($35M-$54M/year) and projected employer/retiree private claim increases (+2% to +5%)"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Open verification lead logged for Alberta Blue Cross and RxA outreach",
+      "citations": [
+        {
+          "locator": "Part 3, Division 2, s. 77(3)(b)(i)-(iv), p. 79",
+          "source_id": "sdc-src-ahcia-2026",
+          "stance": "contextualizes"
+        },
+        {
+          "locator": "Calgary Herald, Sept. 25, 2026 (projected savings & prior authorization warning)",
+          "source_id": "sdc-src-calgary-herald-bill11",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "unverified",
+      "id": "sdc-lead-biologic-adjudication-and-psp-gaps",
+      "kind": "lead",
+      "next_check": "2027-01-15",
+      "research_state": "held",
+      "summary": "While AHCIA s. 77(3) legally preserves Coverage for Seniors backstop coverage when a private plan exhausts its cap or denies a drug, the October 2026 Alberta Blue Cross technical Pharmacy Benefact COB manual has not yet been independently retrieved. Open operational check: whether point-of-sale pharmacy adjudication automatically cascades Special Authorization biologic claims to Plan 66 upon private-cap exhaustion or private prior-authorization denial without manual pharmacist override or disruption to manufacturer Patient Support Programs.",
+      "title": "Open check: Pharmacy-counter adjudication of Special Authorization biologics and Patient Support Programs after Oct. 1, 2026"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Open verification lead logged for Alberta Health, Alberta Blue Cross, and ARTA outreach",
+      "citations": [
+        {
+          "locator": "Section 1: Province becomes payor of last resort",
+          "source_id": "sdc-src-equitable-bill11",
+          "stance": "contextualizes"
+        },
+        {
+          "locator": "What does this change mean for ARTA members residing in Alberta? (Oct. 8, 2026)",
+          "source_id": "sdc-src-arta-bill11",
+          "stance": "contextualizes"
+        },
+        {
+          "locator": "Calgary Herald, Sept. 25, 2026 (projected savings & prior authorization warning)",
+          "source_id": "sdc-src-calgary-herald-bill11",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "unverified",
+      "id": "sdc-lead-ministerial-savings-and-retiree-redesign",
+      "kind": "lead",
+      "next_check": "2027-01-15",
+      "research_state": "held",
+      "summary": "Three public-interest records remain undisclosed as of Nov. 28, 2026: (1) Alberta Health's itemized actuarial model separating projected provincial savings from the $25-to-$35 copay cap versus Bill 11 COB rules (reported as $35M-$54M/year in secondary press); (2) the exact regulatory or Ministerial Order instrument excluding Health Care Spending Accounts from AHCIA s. 77; and (3) actual January 1, 2027 premium and benefit-design changes adopted by ARTA, Alberta Blue Cross individual retiree plans, and municipal employers.",
+      "title": "Open check: Itemized actuarial savings breakdown, HCSA carve-out legal instrument, and Jan. 1, 2027 retiree-plan renewals"
+    },
+    {
+      "as_of": "2026-11-28T02:35:00Z",
+      "attribution": "Government of Alberta (2024-25 Health Annual Report; 2025-26 & 2026-27 Estimates; June 10, 2025 release; CBC News)",
+      "citations": [
+        {
+          "locator": "Statement of Operations / Voted Expenses Schedule, Program 4.3 & 4.4",
+          "source_id": "sdc-src-hlth-ar-2024-25",
+          "stance": "supports"
+        },
+        {
+          "locator": "Primary and Preventative Health Services, Expense Vote (p. 188) and Contingency Vote (p. 190), Program 4.3 & 4.4",
+          "source_id": "sdc-src-budget-2026-est",
+          "stance": "supports"
+        },
+        {
+          "locator": "Media release body and Quick facts",
+          "source_id": "sdc-src-goa-copay-release",
+          "stance": "contextualizes"
+        },
+        {
+          "locator": "CBC News, July 30, 2026 (Ministry statement to CBC)",
+          "source_id": "sdc-src-cbc-bill11",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "sdc-money-public-drug-program-spending",
+      "kind": "money_flow",
+      "next_check": "2027-06-30",
+      "research_state": "approved",
+      "summary": "On strictly separate accounting bases (CAD): (a) Audited 2024-25 actuals (Health Annual Report): Program 4.3 Seniors Drug, Dental, Optical and Supplemental Health Benefits reached $961.608M (+$79.167M over its $882.441M budget) and Program 4.4 Non-Group reached $245.330M (+$31.005M over its $214.325M budget), within $2,984.660M total Program 4 spending. (b) Voted 2026-27 Estimates (Primary and Preventative Health Services): Program 4.3 is estimated at $939.409M (vs. $826.209M restated 2025-26 Expense Vote Budget/Forecast plus $136.693M 2025-26 Contingency Vote Forecast = $962.902M combined 2025-26 Forecast) and Program 4.4 at $235.828M (vs. $261.607M 2025-26 Forecast). (c) Unaudited ministerial disclosures: ~$1.3B combined 2023-24 administrative/program cost (projected +$194M by 2026-27 at ~7%/year growth across ~760,000 seniors and ~75,000 Non-Group enrollees), and ~$1.1B reported to CBC News for 2025-26 across >843,000 seniors 65+.",
+      "title": "Public spending on Alberta seniors' and non-group drug programs (separate audited vs. budgeted bases)"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "Government of Alberta, Budget 2026 Fiscal Plan",
+      "citations": [
+        {
+          "locator": "p. 13 & p. 64, Sustainable Fiscal Planning and Reporting & Sensitivities",
+          "source_id": "surplus-source-budget-2026-fp",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "surplus-claim-breakeven-rules",
+      "kind": "claim",
+      "next_check": "Check Budget 2027 (Feb 2027) for any amendments to the Sustainable Fiscal Planning and Reporting Act.",
+      "research_state": "approved",
+      "summary": "Alberta's own February 2026 Fiscal Plan projected deficits across 2026-27 (-$9.4B), 2027-28 (-$7.6B), and 2028-29 (-$6.9B), prompting a planned review of the Sustainable Fiscal Planning and Reporting Act, and stated that balancing the 2026-27 budget required US$74/bbl WTI (rising to US$77/bbl in 2027-28).",
+      "title": "Budget 2026 required US$74/bbl WTI to break even and projected -$23.9B in deficits over three years"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "Government of Alberta, 2026-27 Q2 Fiscal Update",
+      "citations": [
+        {
+          "locator": "pp. 9-10, 12, Assets and Liabilities & Cash Adjustments",
+          "source_id": "surplus-source-q2-2026-27",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "surplus-claim-cash-and-debt",
+      "kind": "claim",
+      "next_check": "Verify final 2026-27 surplus cash allocation and March 31, 2027 debt balances in June 2027.",
+      "research_state": "approved",
+      "summary": "Under Canadian PSAS consolidation, $5.18B of the $8.47B Q2 surplus is retained inside funds and agencies (including $2.32B in the Heritage Fund) and -$2.99B funds capital investment cash needs; after +$3.60B in timing adjustments and ATB dividends, only $3.90B (46%) is surplus cash available for allocation. Gross taxpayer-supported debt rises +$4.57B to $90.62B (mostly $4.11B in maturity prefunding offset by a $3.94B debt-retirement asset), while net debt-to-GDP improves to 5.1%.",
+      "title": "Only $3.9B of the $8.5B Q2 accrual surplus is spendable cash, while taxpayer-supported debt rises to $90.6B"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "Government of Alberta, Treasury Board and Finance",
+      "citations": [
+        {
+          "locator": "pp. 9-10, 12, Assets and Liabilities & Cash Adjustments",
+          "source_id": "surplus-source-q2-2026-27",
+          "stance": "contextualizes"
+        },
+        {
+          "locator": "pp. 6, 20-21, Per Capita Market Value & Historical Summary of Operations",
+          "source_id": "surplus-source-hf-ar-2025-26",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "surplus-claim-government-account",
+      "kind": "claim",
+      "next_check": "Check 2026-27 Heritage Fund Annual Report for final surplus cash deposit and retention totals.",
+      "research_state": "approved",
+      "summary": "In its fiscal updates and Heritage Fund report, the Government of Alberta argues that it used prudent commodity assumptions in Budget 2026, avoided $12.2B in budgeted borrowing, maintains Canada's lowest net debt-to-GDP ratio (5.1%), and enacted Bill 10 (2023) to stop four decades of withdrawing Heritage Fund earnings ($42.0B removed from 1982 to 2022) while depositing $5.6B in surplus cash from 2022-23 through 2025-26.",
+      "title": "Government's fiscal-stewardship account: conservative budgeting, ending Heritage Fund raids, and lowest net debt-to-GDP"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "WhoOwnsAlberta calculation from Heritage Fund Annual Report 2025-26 and Statistics Canada Tables 18-10-0005-01 & 17-10-0005-01",
+      "citations": [
+        {
+          "locator": "pp. 6, 20-21, Per Capita Market Value & Historical Summary of Operations",
+          "source_id": "surplus-source-hf-ar-2025-26",
+          "stance": "supports"
+        },
+        {
+          "locator": "Alberta, All-items (2002=100), annual average 1986, 2015, 2025",
+          "source_id": "surplus-source-statcan-cpi",
+          "stance": "supports"
+        },
+        {
+          "locator": "Alberta, Total - gender, All ages, July 1 estimates 1986, 2015, 2026",
+          "source_id": "surplus-source-statcan-pop",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "analysis",
+      "id": "surplus-claim-heritage-per-capita",
+      "kind": "claim",
+      "next_check": "Recompute with full-year 2026 Alberta CPI and 2026-27 Heritage Fund Annual Report when published.",
+      "research_state": "approved",
+      "summary": "Deflating historical Heritage Fund balances with Statistics Canada's Alberta CPI (1986: 63.7; 2025: 172.2) and dividing by Alberta's population (1986: 2.43M; 2026: 5.10M) shows the March 1986 peak ($12.69B nominal) equals $34.31B in 2025 dollars, or $14,102 per resident. March 2026 fair value ($32.0B) equals $6,273 per resident (consistent with the fund's own Annual Report), and the $36.2B Q2 forecast equals $7,097 per resident—50% below 1986.",
+      "title": "Adjusted for Alberta inflation and population, the $36.2B Heritage Fund is still half its 1986 per-capita peak"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "CBC News reporting of Premier Danielle Smith and Energy Minister Brian Jean (Nov 13, 2026)",
+      "citations": [
+        {
+          "locator": "Main article body (CBC News Edmonton, Nov 13, 2026)",
+          "source_id": "surplus-source-cbc-ogp-2026",
+          "stance": "supports"
+        },
+        {
+          "locator": "Sheet OASR00077 aggregate across 109 reporting projects",
+          "source_id": "surplus-source-os-2025",
+          "stance": "contextualizes"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "attributed_claim",
+      "id": "surplus-claim-ogp-proposal",
+      "kind": "claim",
+      "next_check": "Obtain formal Oil Sands Growth Program regulations and ministry fiscal-impact estimates when launched in Spring 2027.",
+      "research_state": "approved",
+      "summary": "On November 13, 2026, Premier Danielle Smith and Energy Minister Brian Jean announced the proposed Oil Sands Growth Program, reported by CBC News to provide approved new developments and expansions with a 2% royalty rate for their first five years of production—stepping up one percentage point annually to 6% in Years 9-10 before reverting to the standard framework. Smith stated the voluntary program will not replace existing project royalties or bypass environmental and Indigenous consultation rules.",
+      "title": "Proposed Oil Sands Growth Program (Nov 13, 2026) would set a 2% gross royalty for Years 1-5 on qualifying new projects"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "Government of Alberta, Energy and Minerals (Alberta Oil Sands Royalty Data)",
+      "citations": [
+        {
+          "locator": "Sheet OASR00077 aggregate across 120 reporting projects",
+          "source_id": "surplus-source-os-2016",
+          "stance": "supports"
+        },
+        {
+          "locator": "Sheet OASR00077 aggregate across 111 reporting projects",
+          "source_id": "surplus-source-os-2022",
+          "stance": "supports"
+        },
+        {
+          "locator": "Sheet OASR00077 aggregate across 109 reporting projects",
+          "source_id": "surplus-source-os-2025",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "surplus-claim-oil-sands-royalty-share",
+      "kind": "claim",
+      "next_check": "Add 2026 project-level oil sands royalty workbook when published in August 2027.",
+      "research_state": "approved",
+      "summary": "Project-level filings from Alberta Energy and Minerals show Alberta's effective oil sands royalty share of gross bitumen revenue did not fall during recent booms: it climbed from 3.7% in 2016 ($0.84B / $22.7B) to 20.0% in 2022 ($18.94B / $94.5B) and stood at 16.6% in 2025 ($13.38B / $80.7B) as pre-payout barrels fell from 48-54% to 21%. However, 36 projects still carry $94.7B in unrecovered balances at end-2025.",
+      "title": "Past oil sands royalty share rose from 3.7% (2016) to 16.6% (2025) as projects matured—falsifying past-decline claims"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "Government of Alberta, Treasury Board and Finance",
+      "citations": [
+        {
+          "locator": "p. 3, Fiscal Plan Summary & Highlights",
+          "source_id": "surplus-source-q2-2026-27",
+          "stance": "supports"
+        },
+        {
+          "locator": "p. 5, Revenue Highlights",
+          "source_id": "surplus-source-q2-2026-27",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "surplus-claim-q2-windfall",
+      "kind": "claim",
+      "next_check": "Verify against 2026-27 audited year-end financial statements (due June 2027).",
+      "research_state": "approved",
+      "summary": "Between Budget 2026 (February) and the Q2 update (November 2026), Alberta's forecast flipped from a -$9.39B deficit to an +$8.47B surplus as WTI rose US$23/bbl from US$60.50 to US$83.50. Three energy-linked revenue lines—non-renewable resource revenue (+$15.40B), corporate income tax (+$1.08B), and APMC/Sturgeon Refinery (+$1.06B)—generated $17.54B, or 94.8% of the $18.50B revenue increase, while total expense rose +$646M (+8.5% YoY operating growth).",
+      "title": "2026-27 Q2 $17.9B turnaround is 94.8% driven by energy prices, not spending cuts"
+    },
+    {
+      "as_of": "2026-11-28T17:30:00Z",
+      "attribution": "Government of Alberta Year-End Reports (2021-22 to 2025-26) and 2026-27 Q2 Update",
+      "citations": [
+        {
+          "locator": "p. 4 & p. 14, Consolidated Fiscal Summary & Historical Fiscal Summary",
+          "source_id": "surplus-source-ye-2025-26",
+          "stance": "supports"
+        },
+        {
+          "locator": "Income Statement (Budget vs Actual)",
+          "source_id": "surplus-source-ye-2021-22",
+          "stance": "supports"
+        },
+        {
+          "locator": "Income Statement (Budget vs Actual)",
+          "source_id": "surplus-source-ye-2022-23",
+          "stance": "supports"
+        },
+        {
+          "locator": "Income Statement (Budget vs Actual)",
+          "source_id": "surplus-source-ye-2023-24",
+          "stance": "supports"
+        },
+        {
+          "locator": "Consolidated Statement of Operations (Budget vs Actual)",
+          "source_id": "surplus-source-ar-2024-25",
+          "stance": "supports"
+        },
+        {
+          "locator": "p. 3, Fiscal Plan Summary & Highlights",
+          "source_id": "surplus-source-q2-2026-27",
+          "stance": "supports"
+        }
+      ],
+      "corrections": [],
+      "epistemic_status": "documented",
+      "id": "surplus-claim-six-year-streak",
+      "kind": "claim",
+      "next_check": "Update 2026-27 forecast column with audited final results in June 2027.",
+      "research_state": "approved",
+      "summary": "Across FY 2021-22 through 2026-27 Q2, spring budgets projected deficits in three of six years (-$18.22B, -$5.21B, -$9.39B), totaling -$29.60B net. Actual/forecast balances instead reached +$38.84B (+$68.44B swing) as non-renewable resource revenue beat budget by +$46.58B while total expenses ran +$6.79B over budget across the six years.",
+      "title": "Six-year 'consecutive surplus' streak was budgeted as a -$29.6B cumulative deficit"
     }
   ],
   "mode": "public",
   "pages": [
+    {
+      "blocks": [
+        {
+          "entry_ids": [
+            "surplus-claim-q2-windfall",
+            "surplus-claim-breakeven-rules",
+            "surplus-claim-six-year-streak"
+          ],
+          "heading": "The surplus turnaround and six-year budget track record",
+          "text": "Official Treasury Board filings show that Alberta's six-year surplus streak was budgeted as a cumulative -$29.6B deficit, and that 94.8% of the 2026-27 Q2 revenue turnaround came from energy-linked revenues rather than spending cuts."
+        },
+        {
+          "entry_ids": [
+            "surplus-claim-cash-and-debt",
+            "surplus-claim-government-account"
+          ],
+          "heading": "Accrual surplus vs. spendable cash, debt, and the government's account",
+          "text": "Consolidated accrual surpluses include billions in retained fund and agency earnings that never enter the General Revenue Fund. Alongside those accounting realities, the record also reflects genuine policy shifts such as ending automatic Heritage Fund income withdrawals."
+        },
+        {
+          "entry_ids": [
+            "surplus-claim-heritage-per-capita",
+            "surplus-claim-oil-sands-royalty-share",
+            "surplus-claim-ogp-proposal"
+          ],
+          "heading": "Heritage Fund per-capita reality and oil sands royalty trends",
+          "text": "Adjusting for Alberta CPI and population shows the Heritage Fund remains half its 1986 real per-capita peak, while project-level royalty data falsifies claims that Alberta's past oil sands royalty percentage fell during recent booms."
+        }
+      ],
+      "id": "alberta-surplus-overview",
+      "summary": "Primary-record fact-check of Alberta's November 2026 Q2 fiscal update graphics: decomposing the $17.9B oil-price swing, accrual-vs-cash reality, real per-capita Heritage Fund value since 1986, and project-level oil sands royalty trends.",
+      "title": "Alberta's Q2 2026-27 Surplus, Heritage Fund & Oil Sands Royalties — Overview"
+    },
     {
       "blocks": [
         {
@@ -1010,10 +1650,70 @@
       "id": "provincial-police-costs-and-mandate",
       "summary": "Separate-basis financial reconciliation of Alberta Sheriffs and Contract Policing Estimates, the 2021 PwC forecast, the 2026-2031 Police Funding Model ramp, the Alberta Next Panel report, and ministerial accounts.",
       "title": "Policing Budgets, Municipal Cost-Sharing & Referendum Mandate"
+    },
+    {
+      "blocks": [
+        {
+          "entry_ids": [
+            "sdc-money-public-drug-program-spending",
+            "sdc-claim-projected-savings-and-employer-shift",
+            "sdc-lead-ministerial-savings-and-retiree-redesign"
+          ],
+          "heading": "Public spending, projected savings, and private-plan cost shifts (separate bases)",
+          "text": "Audited actuals, voted estimates, ministerial summaries, and insurer projections are kept strictly separate below and must never be summed across bases."
+        },
+        {
+          "entry_ids": [
+            "sdc-claim-five-province-drug-baseline",
+            "sdc-claim-government-rationale-countercontext"
+          ],
+          "heading": "Five-province comparison and government fiscal-sustainability rationale",
+          "text": "Alberta's post-Bill 11 model remains universal and premium-free, producing lower out-of-pocket costs for many uninsured middle-income seniors than income-tested plans in BC, Manitoba, or Quebec, while imposing higher per-prescription caps than Ontario or income-eligible Saskatchewan seniors."
+        }
+      ],
+      "id": "seniors-drug-coverage-baselines-and-fiscal",
+      "summary": "Separate-basis public spending ledger (2024-25 audited actuals vs. 2026-27 Estimates), reported provincial savings and employer claim projections, five-province senior drug plan comparison, and the government's fiscal-sustainability account.",
+      "title": "Fiscal Accounting, Five-Province Baseline & Government Rationale"
+    },
+    {
+      "blocks": [
+        {
+          "entry_ids": [
+            "sdc-claim-bill11-statutory-cob",
+            "sdc-claim-bill11-age65-employer-ban"
+          ],
+          "heading": "Statutory rewrite: Bill 11 (2025) payor of last resort & age-65 worker protection",
+          "text": "Effective October 1, 2026, Part 3 of the amended Alberta Health Care Insurance Act (enacted by Bill 11, Health Statutes Amendment Act, 2025 (No. 2), SA 2025, c. 21 — distinct from 2024's policing bill) reversed coordination of benefits so private employer, municipal, provincial, and individual supplemental plans pay first, while barring employers from terminating or reducing active-employee benefits at age 65."
+        },
+        {
+          "entry_ids": [
+            "sdc-claim-copay-cap-increase-1994-2026",
+            "sdc-claim-biologics-and-cap-exhaustion",
+            "sdc-calc-household-cost-waterfalls"
+          ],
+          "heading": "Co-payment cap increase ($25 to $35) and household cost waterfalls",
+          "text": "Between July 1, 2025 and April 1, 2026, Alberta raised the Coverage for Seniors and Non-Group prescription co-payment cap by 40% after 31 years unchanged since 1994. Combined with private-first billing, retirees holding capped personal supplemental plans face rapid cap exhaustion."
+        },
+        {
+          "entry_ids": [
+            "sdc-lead-biologic-adjudication-and-psp-gaps"
+          ],
+          "heading": "Open operational checks",
+          "text": "Pharmacy-counter adjudication mechanics for Special Authorization biologics and Patient Support Programs remain under active verification pending retrieval of Alberta Blue Cross's October 2026 COB Benefact manual."
+        }
+      ],
+      "id": "seniors-drug-coverage-overview",
+      "summary": "Primary-record analysis of Alberta's 2025-2026 Coverage for Seniors co-payment cap increase ($25 to $35), Bill 11 (2025) payor-of-last-resort rules for individual and employer plans, the age-65 employer benefit mandate, and biologic cap-exhaustion mechanics.",
+      "title": "Alberta Seniors' Drug Coverage, Bill 11 & the $35 Co-Payment Cap"
     }
   ],
   "profile": "wiki-v1-site",
   "scopes": [
+    {
+      "coverage": "Primary-record analysis of Alberta's November 2026 Q2 fiscal update ($8.5B forecast surplus, $3.9B surplus cash, $90.6B taxpayer-supported debt), Budget 2026 Fiscal Plan sensitivities and US$74/bbl breakeven, six-year budget-vs-actual fiscal results (2021-22 to 2026-27 Q2), Heritage Savings Trust Fund 1976-2026 historical operations adjusted via Statistics Canada Alberta CPI and population, 2016-2025 project-level oil sands royalty data, and CBC News reporting of Alberta's November 13, 2026 Oil Sands Growth Program announcement. Formal Spring 2027 regulations and foregone-revenue estimates remain held.",
+      "id": "alberta-surplus-royalty-share",
+      "research_as_of": "2026-11-28T17:30:00Z"
+    },
     {
       "coverage": "Public-record slice of Alberta's 2019–23 DynaLIFE community laboratory contract from the November 2025 Auditor General examination, AHS audited FY 2022–23 and 2023–24 financial statements, January 27, 2022 public AHS board minutes, November 20, 2025 Alberta Hansard, March 18, 2026 Main Estimates, November 2026 OAG recommendation status summaries, November 17, 2026 Public Accounts Committee testimony, and a reconciliation note on November 19, 2025 Global News / Canadian Press $109M headline reporting. Former-vendor operational claims remain privately held pending outreach.",
       "id": "dynalife-community-lab-contract",
@@ -1023,9 +1723,53 @@
       "coverage": "Primary-record audit of Alberta Bill 44 (163-page First Reading bill / 168-page PDF amending 20 statutes, Nov. 23, 2026), OIC 241/2025 & OIC 116/2026, 2005-2026 policing/inquiry/detention statutes (PC, NDP, Kenney & Smith eras), 2025-27 Government Estimates, 2021 PwC APPS Transition Study, Renewed Police Funding Model, Alberta Next Panel Report, Oct. 19, 2026 referendum OICs, and ON/QC/BC/MB primary statutory baselines. Active criminal proceedings and unretrieved stakeholder submissions remain privately excluded.",
       "id": "provincial-police-bill-44-and-accountability",
       "research_as_of": "2026-11-27T21:31:00Z"
+    },
+    {
+      "coverage": "Primary-record audit of Alberta Bill 11 (Health Statutes Amendment Act, 2025 (No. 2), SA 2025, c. 21, Part 3 effective Oct. 1, 2026), amended Alberta Health Care Insurance Act (RSA 2000, c. A-20, ss. 74-82), Coverage for Seniors $25-to-$35 co-payment cap phase-in (July 1, 2025 - April 1, 2026), 1994-2026 Alberta baseline, 2024-25 Health Annual Report & 2025-27 Estimates, biologic cap-exhaustion mechanics, and 5-province baseline (ON, BC, SK, QC, MB).",
+      "id": "seniors-drug-coverage-bill-11-and-copays",
+      "research_as_of": "2026-11-28T02:35:00Z"
     }
   ],
   "share_kits": [
+    {
+      "article_id": "alberta-q2-surplus-windfall-fact-check",
+      "cited_entry_ids": [
+        "surplus-claim-q2-windfall",
+        "surplus-claim-breakeven-rules",
+        "surplus-claim-six-year-streak",
+        "surplus-claim-cash-and-debt",
+        "surplus-claim-heritage-per-capita",
+        "surplus-claim-oil-sands-royalty-share",
+        "surplus-claim-ogp-proposal",
+        "surplus-claim-government-account"
+      ],
+      "id": "alberta-surplus-facebook-kit",
+      "images": [
+        {
+          "alt": "Bar chart comparing Alberta spring budget balances against actual/Q2 results from 2021-22 to 2026-27, showing -$29.6B net budgeted deficits flipped to +$38.8B surpluses as royalties beat budget by +$46.6B while spending ran +$6.8B over budget.",
+          "filename": "01-card-1-budgeted-deficits.png",
+          "label": "Card 1/4: They Budgeted -$29.6B in Deficits"
+        },
+        {
+          "alt": "Waterfall chart showing Budget 2026 -$9.4B deficit flipping to +$8.5B Q2 surplus via +$17.5B in energy-linked revenue while spending rose $0.7B, paired with a bar showing only $3.9B is actual spendable cash.",
+          "filename": "02-card-2-oil-not-cash.png",
+          "label": "Card 2/4: 95% Oil Windfall, Only $3.9B Is Cash"
+        },
+        {
+          "alt": "Bar chart of Heritage Fund value in constant 2025 Alberta dollars per resident, comparing March 1986 peak ($14,102/person) against March 2015 ($5,679), March 2026 ($6,273), and March 2027 Q2 forecast ($7,097, -50% below 1986).",
+          "filename": "03-card-3-heritage-per-capita.png",
+          "label": "Card 3/4: Heritage Fund Still Half Its 1986 Value Per Person"
+        },
+        {
+          "alt": "Two-part bar chart showing actual 2016-2025 Alberta oil sands effective royalty rates rising from 3.7% to 16.6% of gross revenue alongside the proposed Nov 13, 2026 Oil Sands Growth Program 10-year schedule starting at 2% fixed for Years 1-5 and stepping up to 6% in Years 9-10.",
+          "filename": "04-card-4-royalty-projection.png",
+          "label": "Card 4/4: Past Royalties Rose — Now Alberta Proposes 2% for New Oil"
+        }
+      ],
+      "platform": "facebook",
+      "summary": "Download the 4 verified 1080x1350 primary-record data cards and copy the ready-to-post Facebook caption and First Comment.",
+      "title": "Share the Q2 Surplus Fact-Check on Facebook — 4-Card Story Kit"
+    },
     {
       "article_id": "bill-44-plain-english-guide",
       "cited_entry_ids": [
@@ -1499,6 +2243,326 @@
       "source_version": "sha256:4024190c79c6083b4a109218708b5d29663dc78fb5e175d7cc0f5b0f2af0d803",
       "title": "Standing Committee on Public Accounts (Ministry of Hospital and Surgical Health Services), Transcript 31-2-14",
       "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/committees/PA/legislature_31/session_2/20261117_0900_01_pa.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-abc-benefact-1256",
+      "published_at": "2025-06-10",
+      "publisher": "Alberta Blue Cross",
+      "source_type": "regulatory",
+      "source_version": "sha256:655eea9592e928915ce09f248af719c4d51250b3e6b73327e30cbe3d39e5efbe",
+      "title": "Pharmacy Benefact Number 1256: Increased co-payment maximums for government-sponsored drug plans",
+      "url": "https://www.ab.bluecross.ca/pdfs/pharmacy-benefacts/pharmacy-benefact-1256.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-aga-bill11",
+      "published_at": "2026-09-22",
+      "publisher": "AGA Benefit Solutions",
+      "source_type": "other",
+      "source_version": "sha256:542efa01c885b6a5ddc7e965fa5079544d6e564fc5ec9972758200e78254e8ca",
+      "title": "A Q&A on Alberta's Bill 11 - What We Know Now, and What Plan Sponsors Can Do",
+      "url": "https://www.aga.ca/en/blogue/q-and-a-alberta-bill-11-what-we-know-now-what-plan-sponsors-can-do"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-ahcia-2026",
+      "published_at": "2026-10-01",
+      "publisher": "Alberta King's Printer",
+      "source_type": "legislation",
+      "source_version": "sha256:6ee7a7a87bc6f692caa8f174a91a85ddb4f9c2368db99d838a0e4a8bf45c8821",
+      "title": "Alberta Health Care Insurance Act, RSA 2000, c. A-20 (Office Consolidation, Current as of October 1, 2026)",
+      "url": "https://kings-printer.alberta.ca/documents/Acts/A20.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-arta-bill11",
+      "published_at": "2026-10-08",
+      "publisher": "Alberta Retired Teachers' Association (ARTA)",
+      "source_type": "other",
+      "source_version": "sha256:100e2638fe6f2c8257e174c608bdb929d2374558c6ad6823187610172f7d1cb0",
+      "title": "How Alberta's Bill 11 Will Affect ARTA Benefits (Gary Sawatzky, COO)",
+      "url": "https://www.artabenefits.net/posts/how-bill-11-will-affect-arta-benefits"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-budget-2026-est",
+      "published_at": null,
+      "publisher": "Government of Alberta (Treasury Board and Finance)",
+      "source_type": "financial_disclosure",
+      "source_version": "sha256:d91601ecf5d361d2ea28add2391d9cf1349862d5fa1f549724123feccc7f7490",
+      "title": "2026-27 Government Estimates: General Revenue Fund",
+      "url": "https://open.alberta.ca/dataset/65514c30-e9f9-4951-9bae-7134edbe293c/resource/71713b5f-01ab-4ec5-9c01-7e49aec66fc1/download/budget-2026-estimates-government-2026-27.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-calgary-herald-bill11",
+      "published_at": "2026-09-25",
+      "publisher": "Calgary Herald",
+      "source_type": "secondary_reporting",
+      "source_version": "sha256:ed7f33d95994187625914d887e79e64331a827d7e5436d1a6bb4448db563490f",
+      "title": "Private health insurance premiums could rise as Bill 11 to take effect",
+      "url": "https://calgaryherald.com/news/politics/alberta-bill-11-private-health-insurance-premiums-could-rise-industry-experts"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-cbc-bill11",
+      "published_at": "2026-07-30",
+      "publisher": "CBC News",
+      "source_type": "secondary_reporting",
+      "source_version": "sha256:053ee7fdab8ee4cd504b5a2dd17d191f4f4ab76270a05af2ad421a01539e0f69",
+      "title": "Working past 65 in Alberta? Your health benefits could soon cost your employer more",
+      "url": "https://www.cbc.ca/news/health/alberta-health-insurance-bill-changes-9.7289272"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-equitable-bill11",
+      "published_at": null,
+      "publisher": "Equitable Life of Canada",
+      "source_type": "other",
+      "source_version": "sha256:56bf05a857175fe4643d7ffb2885487f3172c8ebb679e23aaf011bd3fe00cfd8",
+      "title": "Alberta Bill 11 legislation takes effect this fall",
+      "url": "https://advisor.equitable.ca/advisor/en/news/alberta-bill-11-legislation-takes-effect-this-fall"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-goa-bill11-official",
+      "published_at": null,
+      "publisher": "Government of Alberta (Primary and Preventative Health Services)",
+      "source_type": "official_record",
+      "source_version": "sha256:c1dac87f4f8c75b10b59dc3464dcd84c0e1ef5dd4caa0ca95d09e699c31fa88c",
+      "title": "Supporting a world-class health care system (Health Statutes Amendment Act, 2025 (No. 2))",
+      "url": "https://www.alberta.ca/supporting-a-world-class-health-care-system"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-goa-cfs",
+      "published_at": null,
+      "publisher": "Government of Alberta",
+      "source_type": "official_record",
+      "source_version": "sha256:6cad2a05054a8feb0114f58734c530f80b05778d716e8af5e6915dd3167accb1",
+      "title": "Coverage for Seniors Program",
+      "url": "https://www.alberta.ca/coverage-for-seniors-program"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-goa-copay-release",
+      "published_at": "2025-06-10",
+      "publisher": "Government of Alberta (Primary and Preventative Health Services)",
+      "source_type": "official_record",
+      "source_version": "sha256:8079ee745ebfdf400be6bf5cff347b9673e7f69819bea7556968caa7d2865222",
+      "title": "Balancing drug coverage for the long-term (Media Release)",
+      "url": "https://www.alberta.ca/release.cfm?xID=93447913D2B63-9523-604D-A538C1BEE1D6197B"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-goa-proclamations",
+      "published_at": null,
+      "publisher": "Government of Alberta",
+      "source_type": "official_record",
+      "source_version": "sha256:9f723360a7cd3b910f7b0e571f5c3b4c04cd500f546bd4d984e193011a09036e",
+      "title": "Proclamations: Health Statutes Amendment Act, 2025 (No. 2) (SA 2025 c21)",
+      "url": "https://www.alberta.ca/proclamations"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-hlth-ar-2024-25",
+      "published_at": "2025-06-01",
+      "publisher": "Government of Alberta (Health)",
+      "source_type": "financial_disclosure",
+      "source_version": "sha256:0adc9772e55cf261b1f630a2e1378ce840e66c0d2868c079e7a849530dbefca8",
+      "title": "Health Annual Report 2024-2025",
+      "url": "https://open.alberta.ca/dataset/4bb6bc99-ab59-47fd-a633-dfc27d7a049e/resource/6920038c-39c3-4dbd-ad36-14c649bff0a6/download/hlth-annual-report-2024-2025.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-prov-bc-pharmacare",
+      "published_at": "2026-11-23",
+      "publisher": "Government of British Columbia",
+      "source_type": "official_record",
+      "source_version": "sha256:6399f52ecfe72a58698a971a02e809a26f98d52cea9eaded719a7be2126000c3",
+      "title": "Fair PharmaCare assistance levels (Regular and Enhanced)",
+      "url": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/pharmacare-for-bc-residents/who-we-cover/fair-pharmacare-plan/how-your-coverage-is-calculated/fair-pharmacare-assistance-levels-regular"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-prov-mb-pharmacare",
+      "published_at": null,
+      "publisher": "Government of Manitoba",
+      "source_type": "official_record",
+      "source_version": "sha256:4e2a011b5fa62002a807c0cd956f0e4a3a2347767fab59865a951141c00c937c",
+      "title": "Manitoba Pharmacare Program",
+      "url": "https://www.gov.mb.ca/health/pharmacare/index.html"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-prov-on-odb",
+      "published_at": null,
+      "publisher": "Government of Ontario",
+      "source_type": "official_record",
+      "source_version": "sha256:aadd80edfe3bfda02fa855b8b81365765dafc5ee8447e688dfc1ad655b6d0c63",
+      "title": "Get coverage for prescription drugs (Ontario Drug Benefit program)",
+      "url": "https://www.ontario.ca/page/get-coverage-prescription-drugs"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-prov-sk-seniors",
+      "published_at": null,
+      "publisher": "Government of Saskatchewan",
+      "source_type": "official_record",
+      "source_version": "sha256:d20f47e732b068f56c4a846dc26d40b4f7241517020ee74ff89422634de26a3a",
+      "title": "Seniors' Drug Plan",
+      "url": "https://www.saskatchewan.ca/residents/health/prescription-drug-plans-and-health-coverage/extended-benefits-and-drug-plan/seniors-drug-plan"
+    },
+    {
+      "accessed_at": "2026-11-28T02:35:00Z",
+      "id": "sdc-src-rxa-copays",
+      "published_at": null,
+      "publisher": "Alberta Pharmacists' Association (RxA)",
+      "source_type": "other",
+      "source_version": "sha256:ad2f46c9a202ef8e369ded40273995207146ca3897d3b3bda5763288b161f4ee",
+      "title": "Increased Medication Copays for Seniors and Non-Group Coverage",
+      "url": "https://rxa.ca/professional-practice/advocacy/protecting-pharmacist-provided-care/increased-copays-for-seniors-and-non-group-coverage/"
+    },
+    {
+      "accessed_at": "2026-11-28T16:27:40Z",
+      "id": "surplus-source-ar-2024-25",
+      "published_at": "2025-06-26",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:9928eabc408f5f6a4770f0d62dc8da42d654e6dd34e3932299265355492de477",
+      "title": "Government of Alberta 2024-25 Annual Report",
+      "url": "https://open.alberta.ca/dataset/7714457c-7527-443a-a7db-dd8c1c8ead86/resource/e6c7f85c-73bc-44d3-af00-edebf01d82a1/download/goa-annual-report-2024-2025.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:27:08Z",
+      "id": "surplus-source-budget-2026-fp",
+      "published_at": "2026-02-26",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:0ce62efa4f0a977c9e0fe583ecfc8b6e17c898d48de49fdb3a29a55efc5883a2",
+      "title": "Budget 2026: 2026-29 Fiscal Plan",
+      "url": "https://open.alberta.ca/dataset/3393a7b5-07bf-4b9f-8aaf-a6d89273297b/resource/58a8d024-398f-482e-b1c2-81a754a97253/download/budget-2026-fiscal-plan-2026-29.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:55:40Z",
+      "id": "surplus-source-cbc-ogp-2026",
+      "published_at": "2026-11-13",
+      "publisher": "CBC News",
+      "source_type": "secondary_reporting",
+      "source_version": "sha256:f14c2661c5d055ad2ae220492433f99e6af7129cff56f65c4b247f564727b29e",
+      "title": "Alberta announces royalty program as part of plan to double oilsands production",
+      "url": "https://www.cbc.ca/news/canada/edmonton/northern-alberta-oilsands-royalties-9.7421165"
+    },
+    {
+      "accessed_at": "2026-11-28T16:24:12Z",
+      "id": "surplus-source-hf-ar-2025-26",
+      "published_at": "2026-10-16",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:47af561790e25badc2513e0eb222dc7a6d6327fdaf90a50ff7682710fcda6d2c",
+      "title": "Alberta Heritage Savings Trust Fund Annual Report 2025-26",
+      "url": "https://open.alberta.ca/dataset/3675e470-646e-4f8a-86a7-c36c6f45471a/resource/64758ffb-d47f-4df2-8da0-10f867f9170a/download/tbf-alberta-heritage-savings-trust-fund-annual-report-2025-2026.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:25:36Z",
+      "id": "surplus-source-os-2016",
+      "published_at": "2020-07-01",
+      "publisher": "Government of Alberta, Energy and Minerals",
+      "source_type": "official_record",
+      "source_version": "sha256:0ed205499d96abbd05ca48b0a49c01f7bc7ccb1a7b5f8abdc4d42ab7f4ab8109",
+      "title": "Alberta Oil Sands Royalty Data — 2016 Project Data (as of May 8, 2020)",
+      "url": "https://open.alberta.ca/dataset/d654eb04-dcb4-4359-abc3-c3914cfbad15/resource/7dbeb69f-2d55-417a-b152-ec6d1bf6391b/download/senergycommunicationswebsites2020-update2016-project-data-for-publication-open-data-as-of-20200.xlsx"
+    },
+    {
+      "accessed_at": "2026-11-28T16:25:36Z",
+      "id": "surplus-source-os-2022",
+      "published_at": "2026-08-20",
+      "publisher": "Government of Alberta, Energy and Minerals",
+      "source_type": "official_record",
+      "source_version": "sha256:f6f92abdee4689ed96acb7207d5c10ffa49eded0657dacbbbe6016fc5c331f19",
+      "title": "Alberta Oil Sands Royalty Data — 2022 Project Data (as of May 6, 2026)",
+      "url": "https://open.alberta.ca/dataset/d654eb04-dcb4-4359-abc3-c3914cfbad15/resource/911ebff0-b970-4a86-a2ef-a37554dfdd0c/download/em-2022-project-data-for-publication-open-data-as-of-2026-05-06.xlsx"
+    },
+    {
+      "accessed_at": "2026-11-28T16:25:36Z",
+      "id": "surplus-source-os-2025",
+      "published_at": "2026-08-20",
+      "publisher": "Government of Alberta, Energy and Minerals",
+      "source_type": "official_record",
+      "source_version": "sha256:595a57b09cb49508d1b19d0587ac340721442f7a11c8406ae364e7e6236f4c15",
+      "title": "Alberta Oil Sands Royalty Data — 2025 Project Data (as of May 6, 2026)",
+      "url": "https://open.alberta.ca/dataset/d654eb04-dcb4-4359-abc3-c3914cfbad15/resource/4fd9dc5b-1606-429d-9c82-d46284c31c6a/download/em-2025-project-data-for-publication-open-data-as-of-2026-05-06.xlsx"
+    },
+    {
+      "accessed_at": "2026-11-28T16:24:12Z",
+      "id": "surplus-source-q2-2026-27",
+      "published_at": "2026-11-26",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:8c105f53b8eda3c8fdd570a65560c5736174e927ac44255d0656bf8b95de5ebd",
+      "title": "2026-27 Second Quarter Fiscal Update and Economic Statement",
+      "url": "https://open.alberta.ca/dataset/9c81a5a7-cdf1-49ad-a923-d1ecb42944e4/resource/a00e9d93-a5d0-4c03-9a62-d7c74d397e91/download/tbf-2026-27-second-quarter-fiscal-update-economic-statement.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:26:10Z",
+      "id": "surplus-source-statcan-cpi",
+      "published_at": "2026-01-20",
+      "publisher": "Statistics Canada",
+      "source_type": "official_record",
+      "source_version": "sha256:80489de14b61e7f6da2ad999eb86d968aee402388c54143f9772c822ed96d15c",
+      "title": "Statistics Canada Table 18-10-0005-01: Consumer Price Index, annual average, not seasonally adjusted",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100005-eng.zip"
+    },
+    {
+      "accessed_at": "2026-11-28T16:26:46Z",
+      "id": "surplus-source-statcan-pop",
+      "published_at": "2026-09-25",
+      "publisher": "Statistics Canada",
+      "source_type": "official_record",
+      "source_version": "sha256:5ab3912c81d240fc61fb7637fab8a315d5954dfa29284b7cc0925e9ea2179614",
+      "title": "Statistics Canada Table 17-10-0005-01: Population estimates on July 1, by age and gender",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100005-eng.zip"
+    },
+    {
+      "accessed_at": "2026-11-28T16:27:40Z",
+      "id": "surplus-source-ye-2021-22",
+      "published_at": "2022-06-29",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:b2b5a6210ae86fe271873d146ad72f14ebe435e90606204719e39ab013687498",
+      "title": "2021-22 Final Results: Year-End Report",
+      "url": "https://open.alberta.ca/dataset/9c81a5a7-cdf1-49ad-a923-d1ecb42944e4/resource/bdda9ccd-6900-41e2-a70b-2b35a5c99590/download/2021-22-final-results-year-end-report.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:27:40Z",
+      "id": "surplus-source-ye-2022-23",
+      "published_at": "2023-06-29",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:a2ead4cddbe160fdfa2935ab11db33f3c86e49f6e8c356480c65f9e8cb55cbfa",
+      "title": "2022-23 Final Results: Year-End Report",
+      "url": "https://open.alberta.ca/dataset/7714457c-7527-443a-a7db-dd8c1c8ead86/resource/e700b94a-bf65-49d1-bdac-af4915338c2c/download/tbf-goa-2022-2023-final-results-year-end-report.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:27:40Z",
+      "id": "surplus-source-ye-2023-24",
+      "published_at": "2024-06-27",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:b625d7e304ff07cfdbb27e8bd0932fe533c0ea19348f308d4ce3f0401df71296",
+      "title": "2023-24 Final Results: Year-End Report",
+      "url": "https://open.alberta.ca/dataset/9c81a5a7-cdf1-49ad-a923-d1ecb42944e4/resource/6d4b2e7f-0d65-4e32-b8b1-8ef318e428c5/download/tbf-goa-2023-2024-final-results-year-end-report.pdf"
+    },
+    {
+      "accessed_at": "2026-11-28T16:24:12Z",
+      "id": "surplus-source-ye-2025-26",
+      "published_at": "2026-10-16",
+      "publisher": "Government of Alberta, Treasury Board and Finance",
+      "source_type": "official_record",
+      "source_version": "sha256:cc9ab88964f5dacb069e51c76dcbfc299acc69e770d250a355c276646445047f",
+      "title": "2025-26 Final Results: Year-End Report",
+      "url": "https://open.alberta.ca/dataset/9c81a5a7-cdf1-49ad-a923-d1ecb42944e4/resource/9dc6f556-8d92-40d5-8bff-82dbe28a8c1b/download/tbf-goa-2025-2026-final-results-year-end-report.pdf"
     }
   ]
 }
